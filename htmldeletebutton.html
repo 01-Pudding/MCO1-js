@@ -1,0 +1,25 @@
+<div id="itemCard">
+  <p>My important item</p>
+  <button id="deleteBtn">Delete</button>
+</div>
+
+<div id="undoBar" hidden>
+  Item deleted. <button id="undoBtn">Undo</button>
+</div>
+
+<div id="confirmModal" hidden>
+  <div class="box">
+    <p>Are you sure you want to delete this?</p>
+    <button id="confirmYes">Yes, delete</button>
+    <button id="confirmNo">Cancel</button>
+  </div>
+</div>
+
+<style>
+  #deleteBtn, #confirmYes { background: #dc2626; color: #fff; border: 0; padding: .5rem 1rem; border-radius: 6px; cursor: pointer; }
+  #confirmModal { position: fixed; inset: 0; background: rgba(0,0,0,.5); display: grid; place-items: center; }
+  #confirmModal[hidden] { display: none; }
+  #confirmModal .box { background: #fff; padding: 1.5rem; border-radius: 12px; }
+</style>
+
+<script src="delete.js"></script>
