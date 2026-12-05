@@ -1,0 +1,22 @@
+<button id="settingsBtn">⚙ Settings</button>
+
+<div id="overlay" hidden></div>
+<div id="settingsPanel" hidden>
+  <h3>Settings</h3>
+  <label>
+    <input type="checkbox" id="darkToggle"> Dark mode
+  </label>
+  <br><br>
+  <button id="closeBtn">Close</button>
+</div>
+
+<style>
+  body.dark { background: #111; color: #eee; }
+  #overlay { position: fixed; inset: 0; background: rgba(0,0,0,.5); }
+  #settingsPanel {
+    position: fixed; top: 50%; left: 50%; transform: translate(-50%, -50%);
+    background: #fff; color: #111; padding: 1.5rem; border-radius: 12px; min-width: 260px;
+  }
+</style>
+
+<script src="settings.js"></script>
